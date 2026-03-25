@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моє Резюме (CV)</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<button id="theme-toggle" class="theme-btn">🌙 Нічна тема</button>
+
+<div class="resume-container">
+
+    <header id="main-header">
+        <h1>Осташевський Тарас</h1>
+        <p><strong>Посада:</strong> Студент</p>
+        <p><strong>Email:</strong> <a href="mailto:taras.ostashevskyi.kb.2024@lpnu.ua">taras.ostashevskyi.kb.2024@lpnu.ua</a></p>
+        <p><strong>Телефон:</strong> +380970175177</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Про мене</h2>
+            <p>Я студент другого курсу, цікавлюсь кібербезпекою та програмуванням.</p>
+        </section>
+
+        <section>
+            <h2>Освіта</h2>
+            <ul>
+                <li><strong>Університет:</strong> Львівська політехніка</li>
+                <li><strong>Спеціальність:</strong> Кібербезпека</li>
+                <li><strong>Роки:</strong> 2024 – 2028</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Проекти</h2>
+            <ol>
+                <li><strong>Бази даних</strong> – MySQL, PHP</li>
+                <li><strong>Мережі</strong> – Cisco Packet Tracer</li>
+                <li><strong>Python скрипти</strong></li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>Навички</h2>
+            <ul>
+                <li>Python</li>
+                <li>MySQL</li>
+                <li>Мережі</li>
+            </ul>
+        </section>
+
+        <section id="comments-wrapper">
+            <h2>Відгуки попередніх роботодавців</h2>
+            <div id="comments-section">
+                <p>Завантаження коментарів...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>Інформація про систему (з localStorage):</h3>
+        <p id="storage-info"></p>
+        <p><small>&copy; Львів 2026</small></p>
+    </footer>
+
+</div>
+
+<div id="feedbackModal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" id="closeModal">&times;</span>
+        <h2>Зворотній зв'язок</h2>
+
+        <form class="feedback-form" action="https://formspree.io/f/mbdzwbpq" method="POST">
+            <label for="name">Ім'я:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Номер телефону:</label>
+            <input type="tel" id="phone" name="phone" required>
+
+            <label for="message">Повідомлення:</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit">Відправити</button>
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
